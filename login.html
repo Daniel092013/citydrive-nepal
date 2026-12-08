@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Log in to manage your CityDrive bookings, or sign up for a free account.">
+    <title>Log in or Sign up | CityDrive Nepal</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <!-- preconnect opens the connection to Google Fonts early, so the font arrives sooner -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- display=swap shows text in a system font at once, then swaps to Inter when it has loaded -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- First thing on the page, so keyboard users can skip the menu -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+    <div class="container navbar">
+        <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+        <nav aria-label="Main navigation">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+                Menu
+            </button>
+            <ul class="nav-links" id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Find a Car</a></li>
+                <li><a href="locations.html">Locations &amp; Guide</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="compliance.html">Compliance</a></li>
+                <li><a class="nav-login" href="login.html" aria-current="page">Log in</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" tabindex="-1">
+    <div class="container section">
+        <div class="auth-card card">
+            <h1>Your CityDrive account</h1>
+            <p class="lead">Log in to manage your bookings, or create a free account.</p>
+            <!-- Honest note: there is no server, so no account is really created or checked -->
+            <p class="notice">Demo only: this page checks the format of your details but does not create or log in to a real account.</p>
+            <!-- Shown when the user was sent here from the booking form -->
+            <p class="notice notice--action" id="loginNext" hidden>Log in or sign up to book your car. You will go straight back to the booking form.</p>
+
+            <!-- Two buttons switch between the forms. aria-pressed tells
+                 screen readers which form is showing; aria-controls says
+                 which part of the page each button changes. -->
+            <div class="auth-switch">
+                <button type="button" class="auth-switch-button" id="showLogin" aria-controls="loginPanel" aria-pressed="true">Log in</button>
+                <button type="button" class="auth-switch-button" id="showSignup" aria-controls="signupPanel" aria-pressed="false">Sign up</button>
+            </div>
+
+            <!-- ===== Log in ===== -->
+            <section id="loginPanel" aria-labelledby="loginTitle">
+                <h2 id="loginTitle" class="auth-title">Log in</h2>
+                <form id="loginForm" novalidate>
+                    <div class="form-group">
+                        <label for="loginEmail">Email address</label>
+                        <input type="email" id="loginEmail" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="loginEmailError">
+                        <p class="field-error" id="loginEmailError"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <div class="password-wrap">
+                            <input type="password" id="loginPassword" name="password" autocomplete="current-password" minlength="8" required aria-describedby="loginPasswordError">
+                            <!-- type="button" so this does not submit the form -->
+                            <button type="button" class="show-password" id="togglePassword" aria-controls="loginPassword" aria-pressed="false">Show</button>
+                        </div>
+                        <p class="field-error" id="loginPasswordError"></p>
+                    </div>
+
+                    <div class="auth-row">
+                        <a href="contact.html">Forgot password?</a>
+                    </div>
+
+                    <button class="button button--block" type="submit">Log in</button>
+                    <p id="loginMessage" class="form-message" role="status" aria-live="polite"></p>
+                </form>
+
+                <p class="auth-swap">New to CityDrive? <a href="#signup" class="js-show-signup">Create an account</a></p>
+            </section>
+
+            <!-- ===== Sign up =====
+                 hidden: only one form shows at a time. JavaScript
+                 switches them; login.html#signup opens this one. -->
+            <section id="signupPanel" aria-labelledby="signupTitle" hidden>
+                <h2 id="signupTitle" class="auth-title">Create an account</h2>
+                <form id="signupForm" novalidate>
+                    <div class="form-group">
+                        <label for="signupName">Full name <span class="required" aria-hidden="true">*</span></label>
+                        <input type="text" id="signupName" name="name" autocomplete="name" required aria-describedby="signupNameError">
+                        <p class="field-error" id="signupNameError"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupEmail">Email address <span class="required" aria-hidden="true">*</span></label>
+                        <input type="email" id="signupEmail" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="signupEmailError">
+                        <p class="field-error" id="signupEmailError"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupPhone">Phone number</label>
+                        <!-- type="tel" opens the number keypad on phones -->
+                        <input type="tel" id="signupPhone" name="phone" autocomplete="tel" placeholder="98XXXXXXXX" aria-describedby="signupPhoneHint">
+                        <p class="hint" id="signupPhoneHint">Optional. Helps us contact you about a booking.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupPassword">Password <span class="required" aria-hidden="true">*</span></label>
+                        <div class="password-wrap">
+                            <!-- new-password: lets password managers suggest a strong password -->
+                            <input type="password" id="signupPassword" name="password" autocomplete="new-password" minlength="8" required aria-describedby="signupPasswordHint signupPasswordError">
+                            <button type="button" class="show-password" aria-controls="signupPassword" aria-pressed="false">Show</button>
+                        </div>
+                        <p class="hint" id="signupPasswordHint">At least 8 characters.</p>
+                        <p class="field-error" id="signupPasswordError"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupConfirm">Confirm password <span class="required" aria-hidden="true">*</span></label>
+                        <!-- data-match names the field this one must equal; main.js checks it -->
+                        <input type="password" id="signupConfirm" name="confirm" autocomplete="new-password" required data-match="signupPassword" aria-describedby="signupConfirmError">
+                        <p class="field-error" id="signupConfirmError"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox" for="signupTerms">
+                            <input type="checkbox" id="signupTerms" name="terms" required aria-describedby="signupTermsError">
+                            <!-- One span, so flexbox keeps the text and link together -->
+                            <span>I agree to the <a href="compliance.html">privacy and rental terms</a></span>
+                        </label>
+                        <p class="field-error" id="signupTermsError"></p>
+                    </div>
+
+                    <button class="button button--block" type="submit">Create account</button>
+                    <p id="signupMessage" class="form-message" role="status" aria-live="polite"></p>
+                </form>
+
+                <p class="auth-swap">Already have an account? <a href="#login" class="js-show-login">Log in</a></p>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+                <p>Convenient, reliable and affordable car rental across Nepal, from Kathmandu to Pokhara and every major airport.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="cars.html">Find a Car</a></li>
+                    <li><a href="locations.html">Pickup Locations</a></li>
+                    <li><a href="locations.html#guide">Rental Guide</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2>Help</h2>
+                <ul>
+                    <li><a href="contact.html">Booking Enquiry</a></li>
+                    <li><a href="login.html">Customer Login</a></li>
+                    <li><a href="compliance.html">Privacy &amp; Compliance</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Contact</h2>
+                <!-- <address> tells browsers and screen readers this is contact information -->
+                <address>
+                    <p>CityDrive Nepal<br>Thamel, Kathmandu</p>
+                    <p>
+                        <a href="tel:+97715550100">+977 1 5550100</a><br>
+                        <a href="mailto:bookings@citydrive.example">bookings@citydrive.example</a>
+                    </p>
+                    <p>Open daily, 7:00 AM &ndash; 8:00 PM</p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityDrive Nepal. A university project &ndash; not a real rental company.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- defer: the scripts download while the page is drawn,
+     then run in order once the HTML has been read. -->
+<script src="scripts/jquery.min.js" defer></script>
+<script src="scripts/main.js" defer></script>
+</body>
+</html>

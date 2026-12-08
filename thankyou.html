@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your CityDrive booking enquiry has been received.">
+    <!-- noindex: a thank-you page should not appear in search results -->
+    <meta name="robots" content="noindex">
+    <title>Thank You | CityDrive Nepal</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <!-- preconnect opens the connection to Google Fonts early, so the font arrives sooner -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- display=swap shows text in a system font at once, then swaps to Inter when it has loaded -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- First thing on the page, so keyboard users can skip the menu -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+    <div class="container navbar">
+        <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+        <nav aria-label="Main navigation">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+                Menu
+            </button>
+            <ul class="nav-links" id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Find a Car</a></li>
+                <li><a href="locations.html">Locations &amp; Guide</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="compliance.html">Compliance</a></li>
+                <li><a class="nav-login" href="login.html">Log in</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+    <section class="hero hero--simple" aria-labelledby="thanks-title">
+        <div class="container">
+            <h1 id="thanks-title">Thank you<span id="thanksName"></span>!</h1>
+            <p>Your booking enquiry has been received. Our team will check availability and reply by email within one working day.</p>
+        </div>
+    </section>
+
+    <div class="container section">
+        <!-- Filled from sessionStorage by main.js. Hidden if there is
+             no saved enquiry (e.g. someone opens this page directly). -->
+        <section class="card summary-card" id="bookingSummary" aria-labelledby="summary-title" hidden>
+            <h2 id="summary-title">Your enquiry</h2>
+            <dl class="spec-list">
+                <div>
+                    <dt>Vehicle</dt>
+                    <dd id="sumVehicle"></dd>
+                </div>
+                <div>
+                    <dt>Pickup location</dt>
+                    <dd id="sumLocation"></dd>
+                </div>
+                <div>
+                    <dt>Rental date</dt>
+                    <dd id="sumDate"></dd>
+                </div>
+                <!-- Hotel rows are shown only if a hotel was chosen -->
+                <div id="sumHotelRow" hidden>
+                    <dt>Hotel</dt>
+                    <dd id="sumHotel"></dd>
+                </div>
+                <div id="sumHotelCostRow" hidden>
+                    <dt>Hotel cost (estimate)</dt>
+                    <dd id="sumHotelCost"></dd>
+                </div>
+                <div>
+                    <dt>Reply to</dt>
+                    <dd id="sumEmail"></dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- Weather at the pickup location, loaded by main.js from
+             the free Open-Meteo service. Hidden until there is an
+             enquiry to show it for. -->
+        <section class="card summary-card weather-card" id="weatherCard" aria-labelledby="weather-title" hidden>
+            <h2 id="weather-title">Weather forecast</h2>
+            <p class="hint" id="weatherIntro"></p>
+            <!-- role="status" reads out "Loading…" and any error -->
+            <p class="weather-status" id="weatherStatus" role="status">Loading the forecast&hellip;</p>
+            <ul class="forecast-list" id="forecastList"></ul>
+            <p class="weather-tip" id="weatherTip" hidden></p>
+            <!-- Open-Meteo's free licence (CC BY 4.0) asks for this credit -->
+            <p class="weather-credit">Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></p>
+        </section>
+
+        <div class="hero-actions hero-actions--center mt-7">
+            <a href="index.html" class="button">Return to home</a>
+            <a href="cars.html" class="button button--outline">Browse more vehicles</a>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+                <p>Convenient, reliable and affordable car rental across Nepal, from Kathmandu to Pokhara and every major airport.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="cars.html">Find a Car</a></li>
+                    <li><a href="locations.html">Pickup Locations</a></li>
+                    <li><a href="locations.html#guide">Rental Guide</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2>Help</h2>
+                <ul>
+                    <li><a href="contact.html">Booking Enquiry</a></li>
+                    <li><a href="login.html">Customer Login</a></li>
+                    <li><a href="compliance.html">Privacy &amp; Compliance</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Contact</h2>
+                <!-- <address> tells browsers and screen readers this is contact information -->
+                <address>
+                    <p>CityDrive Nepal<br>Thamel, Kathmandu</p>
+                    <p>
+                        <a href="tel:+97715550100">+977 1 5550100</a><br>
+                        <a href="mailto:bookings@citydrive.example">bookings@citydrive.example</a>
+                    </p>
+                    <p>Open daily, 7:00 AM &ndash; 8:00 PM</p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityDrive Nepal. A university project &ndash; not a real rental company.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- defer: the scripts download while the page is drawn,
+     then run in order once the HTML has been read. -->
+<script src="scripts/jquery.min.js" defer></script>
+<script src="scripts/main.js" defer></script>
+</body>
+</html>

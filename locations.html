@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CityDrive pickup locations, opening hours, rental requirements and driving tips for Nepal.">
+    <title>Pickup Locations and Rental Guide | CityDrive Nepal</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <!-- preconnect opens the connection to Google Fonts early, so the font arrives sooner -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- display=swap shows text in a system font at once, then swaps to Inter when it has loaded -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- First thing on the page, so keyboard users can skip the menu -->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+    <div class="container navbar">
+        <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+        <nav aria-label="Main navigation">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+                <span class="menu-icon" aria-hidden="true"></span>
+                Menu
+            </button>
+            <ul class="nav-links" id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Find a Car</a></li>
+                <li><a href="locations.html" aria-current="page">Locations &amp; Guide</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="compliance.html">Compliance</a></li>
+                <li><a class="nav-login" href="login.html">Log in</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+    <div class="page-head">
+        <div class="container">
+            <h1>Pickup Locations &amp; Rental Guide</h1>
+            <p class="lead">Collect your car at 15 locations across Nepal. Read the rental requirements and driving tips before you travel.</p>
+        </div>
+    </div>
+
+    <div class="container section">
+        <!-- loading="lazy": the browser only downloads this photo when it is about to scroll into view -->
+        <img class="wide-photo tilt" src="images/citydrive-location.jpg" alt="Tribhuvan International Airport terminal building in Kathmandu" width="736" height="480" loading="lazy">
+
+        <h2 class="mt-7">CityDrive pickup locations</h2>
+        <p class="note">Opening hours shown are sample times. Please confirm with CityDrive when you enquire.</p>
+
+        <!-- Photos of the 14 locations come from Wikimedia Commons under free
+             licences that require a credit, so each card names the photographer
+             and links to the original photo and its licence. -->
+        <h3 class="loc-group">Airports</h3>
+        <div class="grid">
+            <article class="card loc-card">
+                <img class="tilt" src="images/citydrive-location.jpg" alt="Tribhuvan International Airport terminal building in Kathmandu" width="736" height="480" loading="lazy">
+                <div class="loc-body">
+                    <h4>Tribhuvan International Airport, Kathmandu</h4>
+                    <p class="hours">Open daily: 5:00 AM &ndash; 10:00 PM</p>
+                    <p>Nepal's main international gateway. Collect your car after arrivals.</p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/pokhara-airport.jpg" alt="Pokhara International Airport terminal seen across the runway while it was being built" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Pokhara International Airport</h4>
+                    <p class="hours">Open daily: 6:00 AM &ndash; 7:00 PM</p>
+                    <p>Convenient for Fewa Lake and the Annapurna region.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:A_scene_of_constructing_Pokhara_International_Airport.jpg">Raju Babu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/bharatpur-airport.jpg" alt="Bharatpur Airport terminal building with its control tower" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Bharatpur Airport, Chitwan</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Gateway to Chitwan National Park.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bharatpur_Airport.jpg">Gaurav Dhwaj Khadka</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/bhairahawa-airport.jpg" alt="Gautam Buddha International Airport terminal lit up in the evening" width="800" height="533" loading="lazy">
+                <div class="loc-body">
+                    <h4>Gautam Buddha Airport, Bhairahawa</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Convenient for Lumbini, the birthplace of the Buddha.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Gautam_Buddha_International_Airport_in_evening.jpg">DrunkYeti</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/biratnagar-airport.jpg" alt="Blue and yellow terminal building at Biratnagar Airport" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Biratnagar Airport</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Gateway to eastern Nepal.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Biratnagar_Airport_2.jpg">PANKAJ_DEO</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/nepalgunj-airport.jpg" alt="Entrance of Nepalgunj Airport with its blue sign" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Nepalgunj Airport</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Gateway to the western Terai and Bardia.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Nepalgunj_AIrport_.jpg">Praneet Acharya</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/janakpur-airport.jpg" alt="Janakpur Airport terminal and control tower" width="800" height="533" loading="lazy">
+                <div class="loc-body">
+                    <h4>Janakpur Airport</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Convenient for Janaki Mandir and Mithila culture.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Janakpur_Bimansthal.jpg">NeelAbodh</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/dhangadhi-airport.jpg" alt="Dhangadhi Airport control tower behind a garden" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Dhangadhi Airport</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 6:00 PM</p>
+                    <p>Gateway to far-western Nepal.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dhangadhi_Airport.jpg">Gaurav Dhwaj Khadka</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+        </div>
+
+        <h3 class="loc-group">Kathmandu Valley</h3>
+        <div class="grid">
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/thamel.jpg" alt="Cycle rickshaws and shops on a busy street in Thamel, Kathmandu" width="800" height="533" loading="lazy">
+                <div class="loc-body">
+                    <h4>Thamel, Kathmandu</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 8:00 PM</p>
+                    <p>Close to hotels, restaurants and trekking shops.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kathmandu,_Nepal,_Thamel_streets.jpg">Vyacheslav Argenberg</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/boudhanath.jpg" alt="The white dome of Boudhanath Stupa with strings of prayer flags" width="800" height="533" loading="lazy">
+                <div class="loc-body">
+                    <h4>Boudhanath, Kathmandu</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 7:00 PM</p>
+                    <p>Near the Boudhanath Stupa, a UNESCO World Heritage Site.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg">Nabin K. Sapkota</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/swayambhunath.jpg" alt="The golden spire of Swayambhunath Stupa with prayer flags" width="800" height="533" loading="lazy">
+                <div class="loc-body">
+                    <h4>Swayambhunath, Kathmandu</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 7:00 PM</p>
+                    <p>Near the hilltop Swayambhunath stupa.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Swayambhunath_Stupa_2,_Kathmandu,_Nepal.jpg">Vyacheslav Argenberg</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/patan.jpg" alt="Pagoda temples in Patan Durbar Square, Lalitpur" width="800" height="450" loading="lazy">
+                <div class="loc-body">
+                    <h4>Patan Durbar Square, Lalitpur</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 7:00 PM</p>
+                    <p>Close to historic Newar architecture and museums.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square-2644.jpg">Bijay Chaurasia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/bhaktapur.jpg" alt="Palace buildings around Bhaktapur Durbar Square" width="800" height="601" loading="lazy">
+                <div class="loc-body">
+                    <h4>Bhaktapur Durbar Square, Bhaktapur</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 7:00 PM</p>
+                    <p>Convenient for the medieval city of Bhaktapur.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_7.jpg">Janak Bhatta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+        </div>
+
+        <h3 class="loc-group">Pokhara</h3>
+        <div class="grid">
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/lakeside.jpg" alt="Phewa Lake at Lakeside, Pokhara, with forested hills behind" width="800" height="600" loading="lazy">
+                <div class="loc-body">
+                    <h4>Lakeside, Pokhara</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 8:00 PM</p>
+                    <p>Beside Fewa Lake, with cafes, hotels and trekking agencies.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Phewa_Lake_Pokhara_Lakeside.jpg">Touristvlogs</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></p>
+                </div>
+            </article>
+            <article class="card loc-card">
+                <img class="tilt" src="images/locations/damside.jpg" alt="Phewa Lake seen from Damside, Pokhara" width="800" height="298" loading="lazy">
+                <div class="loc-body">
+                    <h4>Damside, Pokhara</h4>
+                    <p class="hours">Open daily: 7:00 AM &ndash; 7:00 PM</p>
+                    <p>A quieter area close to Fewa Lake and the Pokhara valley.</p>
+                    <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pokhara_Dam_Side_(230032693).jpeg">Farooq Mian</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></p>
+                </div>
+            </article>
+        </div>
+
+        <!-- id="guide" is the target of the "Rental Guide" links -->
+        <h2 id="guide" class="mt-7">Rental requirements</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Driving licence</h3>
+                <p>A valid driving licence that meets CityDrive requirements and Nepali law. Visitors from abroad should also carry an International Driving Permit.</p>
+            </div>
+            <div class="card">
+                <h3>Deposit</h3>
+                <p>A security deposit may be required before the vehicle is collected.</p>
+            </div>
+            <div class="card">
+                <h3>Protection</h3>
+                <p>Review the protection options on each vehicle page before confirming your rental.</p>
+            </div>
+        </div>
+
+        <h2 class="mt-7">Driving guidance</h2>
+        <div class="card">
+            <ul class="tick-list">
+                <li>Vehicles in Nepal drive on the left-hand side of the road. Follow local speed limits, road signs and parking restrictions.</li>
+                <li>Traffic in the Kathmandu Valley can be heavy, so allow extra time and avoid peak hours where possible.</li>
+                <li>Mountain roads can be narrow and winding, and conditions can worsen in the monsoon. Check road conditions and fuel before long journeys.</li>
+                <li>Consult official road authorities for current road rules and legal requirements.</li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html" aria-label="CityDrive home">City<span>Drive</span></a>
+                <p>Convenient, reliable and affordable car rental across Nepal, from Kathmandu to Pokhara and every major airport.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2>Explore</h2>
+                <ul>
+                    <li><a href="cars.html">Find a Car</a></li>
+                    <li><a href="locations.html">Pickup Locations</a></li>
+                    <li><a href="locations.html#guide">Rental Guide</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2>Help</h2>
+                <ul>
+                    <li><a href="contact.html">Booking Enquiry</a></li>
+                    <li><a href="login.html">Customer Login</a></li>
+                    <li><a href="compliance.html">Privacy &amp; Compliance</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Contact</h2>
+                <!-- <address> tells browsers and screen readers this is contact information -->
+                <address>
+                    <p>CityDrive Nepal<br>Thamel, Kathmandu</p>
+                    <p>
+                        <a href="tel:+97715550100">+977 1 5550100</a><br>
+                        <a href="mailto:bookings@citydrive.example">bookings@citydrive.example</a>
+                    </p>
+                    <p>Open daily, 7:00 AM &ndash; 8:00 PM</p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityDrive Nepal. A university project &ndash; not a real rental company.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- defer: the scripts download while the page is drawn,
+     then run in order once the HTML has been read. -->
+<script src="scripts/jquery.min.js" defer></script>
+<script src="scripts/main.js" defer></script>
+</body>
+</html>
